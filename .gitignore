@@ -1,0 +1,12 @@
+# Secrets & local environment
+.env
+.venv/
+__pycache__/
+*.py[cod]
+
+# Generated embedding index (rebuilt on demand via --rebuild)
+cache/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
